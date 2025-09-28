@@ -1,0 +1,14 @@
+Sep 28, 2025 12:19:21 PM util.LogConfig configure
+INFO: Logging initialized (file: scheduler.log)
+Sep 28, 2025 12:21:52 PM MainApp handleAdd
+WARNING: Add failed: Invalid time format. Use HH:mm (e.g., 09:30).
+Sep 28, 2025 12:22:23 PM core.ScheduleManager addTask
+INFO: Task added: morning walk (09:00-10:00)
+Sep 28, 2025 12:23:26 PM core.ScheduleManager editTask
+INFO: Task edited: evening walk
+Sep 28, 2025 12:24:20 PM core.ScheduleManager removeTaskByIdOrTitle
+INFO: Removed task matching: evening walk
+Sep 28, 2025 12:31:52 PM util.LogConfig configure
+INFO: Logging initialized (file: scheduler.log)
+Sep 28, 2025 12:32:09 PM MainApp handleAdd
+WARNING: Add failed: Invalid time format. Use HH:mm (e.g., 09:30).
